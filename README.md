@@ -1,5 +1,7 @@
 # minshop
 
+> **Rabix Style — R2 ছাড়া ডিপ্লয়:** এই দোকানের জন্য [বাংলা সেটআপ গাইড](FREE-SETUP.bn.md) অনুসরণ করুন। এই ফর্কের ডিফল্ট কনফিগ Workers Free + D1 + KV। নিচের মূল টেমপ্লেটের “Deploy to Cloudflare” বোতাম বা R2 provisioning কমান্ড ব্যবহার করবেন না।
+
 [![Verify](https://github.com/ddyy/minshop/actions/workflows/verify.yml/badge.svg)](https://github.com/ddyy/minshop/actions/workflows/verify.yml)
 [![npm](https://img.shields.io/npm/v/create-minshop?label=create-minshop)](https://www.npmjs.com/package/create-minshop)
 [![npm downloads](https://img.shields.io/npm/dm/create-minshop)](https://www.npmjs.com/package/create-minshop)
